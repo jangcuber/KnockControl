@@ -2,7 +2,7 @@ Package: com.jangcuber.knockcontrol
 Name: KnockControl
 Depends: mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64 iphoneos-arm64e
-Version: 1.0.1
+Version: 1.0.2
 Description: Double tap to wake/sleep, and swipe to unlock enhancements.
 Maintainer: jangcuber
 Author: jangcuber
