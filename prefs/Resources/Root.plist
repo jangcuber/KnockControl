@@ -1,0 +1,146 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>노크온 (KnockOn)</string>
+            <key>footerText</key>
+            <string>설정 변경 후 리스프링이 필요할 수 있습니다.</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.jangcuber.knockcontrol</string>
+            <key>key</key>
+            <string>knockOn</string>
+            <key>label</key>
+            <string>한 번 탭하여 깨우기 비활성화 및 두 번 탭하여 깨우기</string>
+            <key>PostNotification</key>
+            <string>com.jangcuber.knockcontrol/prefsChanged</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.jangcuber.knockcontrol</string>
+            <key>key</key>
+            <string>swipeToUnlock</string>
+            <key>label</key>
+            <string>잠금 해제시 바로 홈스크린 진입</string>
+            <key>PostNotification</key>
+            <string>com.jangcuber.knockcontrol/prefsChanged</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>노크오프 (KnockOff) - Tweak Features</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.jangcuber.knockcontrol</string>
+            <key>key</key>
+            <string>homeEnabled</string>
+            <key>label</key>
+            <string>Double Tap on HomeScreen</string>
+            <key>PostNotification</key>
+            <string>com.jangcuber.knockcontrol/prefsChanged</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.jangcuber.knockcontrol</string>
+            <key>key</key>
+            <string>lockEnabled</string>
+            <key>label</key>
+            <string>Double Tap on LockScreen</string>
+            <key>PostNotification</key>
+            <string>com.jangcuber.knockcontrol/prefsChanged</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <true/>
+            <key>defaults</key>
+            <string>com.jangcuber.knockcontrol</string>
+            <key>key</key>
+            <string>statusEnabled</string>
+            <key>label</key>
+            <string>Double Tap on StatusBar</string>
+            <key>PostNotification</key>
+            <string>com.jangcuber.knockcontrol/prefsChanged</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <false/>
+            <key>defaults</key>
+            <string>com.jangcuber.knockcontrol</string>
+            <key>key</key>
+            <string>doneEnabled</string>
+            <key>label</key>
+            <string>Double Tap on Done/Add Widgets</string>
+            <key>PostNotification</key>
+            <string>com.jangcuber.knockcontrol/prefsChanged</string>
+        </dict>
+        
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>노크오프 (KnockOff) - Extra Features</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <false/>
+            <key>defaults</key>
+            <string>com.jangcuber.knockcontrol</string>
+            <key>key</key>
+            <string>threeEnabled</string>
+            <key>label</key>
+            <string>Triple Tap To Lock</string>
+            <key>PostNotification</key>
+            <string>com.jangcuber.knockcontrol/prefsChanged</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>default</key>
+            <false/>
+            <key>defaults</key>
+            <string>com.jangcuber.knockcontrol</string>
+            <key>key</key>
+            <string>hapticEnabled</string>
+            <key>label</key>
+            <string>Haptic Lock Feedback</string>
+            <key>PostNotification</key>
+            <string>com.jangcuber.knockcontrol/prefsChanged</string>
+        </dict>
+
+    </array>
+    <key>title</key>
+    <string>KnockControl</string>
+</dict>
